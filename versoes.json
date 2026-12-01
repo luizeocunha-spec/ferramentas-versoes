@@ -14,6 +14,20 @@
         "sha256": "2800a943f2b75093a87b473643aa5b8466136cb24fff69a2c01c78306db1a598",
         "tamanho": 178939
       }
+    },
+    {
+      "versao": "2026.12.02",
+      "data": "01/12/2026",
+      "commit": "2ad1b630",
+      "notas": "Fix: Cruzamento (extrator_nf_link) e Simples Lookup (requests) agora funcionam",
+      "runtime": "py3.13.14-c5b730f8",
+      "retirada": false,
+      "codigo": {
+        "arquivo": "Central_2026.12.02.zip",
+        "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.02/Central_2026.12.02.zip",
+        "sha256": "62e31e2b96fdcd3dcf559d18b98681f8ee3deef9ceae4e3ff340dcb4195b78ef",
+        "tamanho": 180935
+      }
     }
   ],
   "runtimes": {
@@ -22,13 +36,19 @@
       "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.01/Central_python_py3.13.14-a288ba6f.zip",
       "sha256": "54e2bda443e8199986637342522c9eae84647a364a0b7de862f37db99c9b32f8",
       "tamanho": 71686280
+    },
+    "py3.13.14-c5b730f8": {
+      "arquivo": "Central_python_py3.13.14-c5b730f8.zip",
+      "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.02/Central_python_py3.13.14-c5b730f8.zip",
+      "sha256": "bd85445f9c4a1368da0c815b26dca2b7dc48203eaedc710286d0dd4eb8727e12",
+      "tamanho": 72112122
     }
   },
   "instalador": {
-    "versao": "2026.12.01",
-    "arquivo": "Central_Setup_2026.12.01.exe",
-    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.01/Central_Setup_2026.12.01.exe",
-    "sha256": "31cdd18253227511f7334bb61d274a2f4839f904d8819d0992b755b5b8f25f28",
-    "tamanho": 50652520
+    "versao": "2026.12.02",
+    "arquivo": "Central_Setup_2026.12.02.exe",
+    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.02/Central_Setup_2026.12.02.exe",
+    "sha256": "54a8246920579a1e20b5ae595129b77fdf193218d1bdfb22442a6b43a9c9f05b",
+    "tamanho": 50952628
   }
 }
