@@ -28,6 +28,20 @@
         "sha256": "62e31e2b96fdcd3dcf559d18b98681f8ee3deef9ceae4e3ff340dcb4195b78ef",
         "tamanho": 180935
       }
+    },
+    {
+      "versao": "2026.12.03",
+      "data": "09/12/2026",
+      "commit": "63d3f86e",
+      "notas": "Calculadora CBS/IBS, correcao do PDF->Excel e surpresa escondida",
+      "runtime": "py3.13.14-c5b730f8",
+      "retirada": false,
+      "codigo": {
+        "arquivo": "Central_2026.12.03.zip",
+        "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.03/Central_2026.12.03.zip",
+        "sha256": "a2bc470f6c39012c84bf3d64aa8d753d402ac2a04bf821f0a29a45658d45c226",
+        "tamanho": 186119
+      }
     }
   ],
   "runtimes": {
@@ -45,10 +59,10 @@
     }
   },
   "instalador": {
-    "versao": "2026.12.02",
-    "arquivo": "Central_Setup_2026.12.02.exe",
-    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.02/Central_Setup_2026.12.02.exe",
-    "sha256": "54a8246920579a1e20b5ae595129b77fdf193218d1bdfb22442a6b43a9c9f05b",
-    "tamanho": 50952628
+    "versao": "2026.12.03",
+    "arquivo": "Central_Setup_2026.12.03.exe",
+    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.03/Central_Setup_2026.12.03.exe",
+    "sha256": "3b1a7ebdb2c0c517ddad20d1589266f538d800a25f4fb5482c1f88052229a8ba",
+    "tamanho": 50956087
   }
 }
