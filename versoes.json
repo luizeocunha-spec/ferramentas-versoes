@@ -56,6 +56,20 @@
         "sha256": "507dc3a8d7bcef2983ec2098eaca5dcfc4dde7bb52433215625d0d34bd19ab44",
         "tamanho": 185065
       }
+    },
+    {
+      "versao": "2026.12.10",
+      "data": "09/12/2026",
+      "commit": "a4a7ad71",
+      "notas": "Aviso de nova versao na tela inicial, com botao Atualizar agora e barra de progresso.",
+      "runtime": "py3.13.14-4990bb71",
+      "retirada": false,
+      "codigo": {
+        "arquivo": "Central_2026.12.10.zip",
+        "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.10/Central_2026.12.10.zip",
+        "sha256": "4cc4b20b698163f7857e0714508a69bc16ad78c8b22abe741024021aa85e5299",
+        "tamanho": 186405
+      }
     }
   ],
   "runtimes": {
@@ -79,10 +93,10 @@
     }
   },
   "instalador": {
-    "versao": "2026.12.09",
-    "arquivo": "Central_Setup_2026.12.09.exe",
-    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.09/Central_Setup_2026.12.09.exe",
-    "sha256": "7cb9311b1ac09c70f4768a24769b0f9952301b6846db2676e850bcd29e19a847",
-    "tamanho": 57707033
+    "versao": "2026.12.10",
+    "arquivo": "Central_Setup_2026.12.10.exe",
+    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.10/Central_Setup_2026.12.10.exe",
+    "sha256": "ca89b191df2fbc9667f4830d01d0f00b83693aad034461d0eb64153f4a12316b",
+    "tamanho": 57707911
   }
 }
