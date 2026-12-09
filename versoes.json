@@ -42,6 +42,20 @@
         "sha256": "a2bc470f6c39012c84bf3d64aa8d753d402ac2a04bf821f0a29a45658d45c226",
         "tamanho": 186119
       }
+    },
+    {
+      "versao": "2026.12.09",
+      "data": "09/12/2026",
+      "commit": "4312707f",
+      "notas": "PDF->Excel e Junta PDF (escala de cinza) funcionam sem instalar nada: Poppler e Visual C++ embutidos. Correcoes de instalacao e limpeza.",
+      "runtime": "py3.13.14-4990bb71",
+      "retirada": false,
+      "codigo": {
+        "arquivo": "Central_2026.12.09.zip",
+        "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.09/Central_2026.12.09.zip",
+        "sha256": "507dc3a8d7bcef2983ec2098eaca5dcfc4dde7bb52433215625d0d34bd19ab44",
+        "tamanho": 185065
+      }
     }
   ],
   "runtimes": {
@@ -56,13 +70,19 @@
       "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.02/Central_python_py3.13.14-c5b730f8.zip",
       "sha256": "bd85445f9c4a1368da0c815b26dca2b7dc48203eaedc710286d0dd4eb8727e12",
       "tamanho": 72112122
+    },
+    "py3.13.14-4990bb71": {
+      "arquivo": "Central_python_py3.13.14-4990bb71.zip",
+      "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.09/Central_python_py3.13.14-4990bb71.zip",
+      "sha256": "3484d7626471709170ca092e92815f995d084bd3a79568c8089f41f26bf7fe78",
+      "tamanho": 81665093
     }
   },
   "instalador": {
-    "versao": "2026.12.03",
-    "arquivo": "Central_Setup_2026.12.03.exe",
-    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.03/Central_Setup_2026.12.03.exe",
-    "sha256": "3b1a7ebdb2c0c517ddad20d1589266f538d800a25f4fb5482c1f88052229a8ba",
-    "tamanho": 50956087
+    "versao": "2026.12.09",
+    "arquivo": "Central_Setup_2026.12.09.exe",
+    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.09/Central_Setup_2026.12.09.exe",
+    "sha256": "7cb9311b1ac09c70f4768a24769b0f9952301b6846db2676e850bcd29e19a847",
+    "tamanho": 57707033
   }
 }
