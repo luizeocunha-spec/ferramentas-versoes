@@ -26,9 +26,6 @@ com a contabilidade, consulta ao Simples Nacional e outras. Ele se atualiza sozi
 - Windows 10 ou 11, 64 bits.
 - **Microsoft Excel instalado** para os programas que salvam em `.xlsb`
   (SPED ECD, MANAD, Extrator NF e Cruzamento).
-- **PDF → Excel** e a opção **escala de cinza** do Junta PDF precisam do
-  [Poppler](https://github.com/oschwartz10612/poppler-windows/releases) instalado e
-  no PATH do Windows.
 - Internet só para baixar atualizações e para o Simples Lookup buscar as bases da Receita.
 
 ---
@@ -102,7 +99,7 @@ Junta vários PDFs num só, escolhendo as páginas de cada um.
 1. Clique em **➕ Adicionar PDFs**.
 2. Opcional: clique em **📄 Páginas…** para escolher as páginas de cada arquivo
    (ex.: `1-3, 5, 7-9`; vazio = todas).
-3. Opcional: marque **🎨 Converter para escala de cinza** (mais lento; exige Poppler).
+3. Opcional: marque **🎨 Converter para escala de cinza** (mais lento).
 4. Clique em **💾 Exportar PDF unificado** e escolha o nome
    (padrão `documento_unificado.pdf`).
 
@@ -204,11 +201,17 @@ Calcula CBS e IBS da Reforma Tributária pela calculadora oficial da Receita.
 |---|---|
 | *"O Windows protegeu o computador"* ao instalar | **Mais informações → Executar assim mesmo**. |
 | Erro ao salvar: arquivo em uso | Feche o arquivo de saída no Excel e tente de novo. |
-| PDF → Excel não converte | Confira se o PDF tem texto selecionável e se o Poppler está instalado. |
+| PDF → Excel não converte | Confira se o PDF tem texto selecionável (não escaneado). |
 | `.xlsb` não é gerado | É preciso ter o Microsoft Excel instalado. |
 | A Central não abre depois de atualizar | Instale de novo pelo link do passo 1. Seus arquivos não são apagados. |
 
-## 6. Desinstalar
+## 6. Componentes de terceiros
+
+O instalador inclui o Python e o [Poppler](https://poppler.freedesktop.org/)
+(binários de [poppler-windows](https://github.com/oschwartz10612/poppler-windows)),
+software livre sob a licença GPL, usado para ler e converter PDFs.
+
+## 7. Desinstalar
 
 **Configurações do Windows → Aplicativos → Aplicativos instalados → Central de
 Ferramentas → Desinstalar.**
