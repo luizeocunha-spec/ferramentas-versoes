@@ -193,6 +193,16 @@ Calcula CBS e IBS da Reforma Tributária pela calculadora oficial da Receita.
 > que não vem no instalador da Central. Sem ela, o cartão avisa que a calculadora não
 > foi encontrada. Fale com o responsável pela Central para instalar.
 
+### 💥 Big Bang (Cruzamentos fiscais)
+Cruza de uma vez a ECD, a EFD ICMS-IPI e a EFD-Contribuições.
+
+> **Programa à parte:** o Big Bang tem instalador e atualizações próprios. Se ele não
+> estiver instalado, o cartão mostra *"Não instalado"* e, ao clicar, oferece o
+> **Baixar instalador** e o link da página dele:
+> **[big-bang-versoes](https://github.com/luizeocunha-spec/big-bang-versoes)**.
+> Depois de instalado, o cartão mostra a versão e abre o Big Bang, que se atualiza
+> sozinho ao abrir.
+
 ---
 
 ## 5. Problemas comuns
