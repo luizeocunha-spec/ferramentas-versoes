@@ -70,6 +70,20 @@
         "sha256": "4cc4b20b698163f7857e0714508a69bc16ad78c8b22abe741024021aa85e5299",
         "tamanho": 186405
       }
+    },
+    {
+      "versao": "2026.12.11",
+      "data": "10/12/2026",
+      "commit": "2357e166",
+      "notas": "Corrige: ferramentas nao abriam pela Central. Saida .xlsb volta a funcionar. Avisos: Abrindo..., erro ao abrir, janela de abertura, status de atualizacao, Historico e Diagnostico.",
+      "runtime": "py3.13.14-4990bb71",
+      "retirada": false,
+      "codigo": {
+        "arquivo": "Central_2026.12.11.zip",
+        "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.11/Central_2026.12.11.zip",
+        "sha256": "eca3610a09619d4c84630edf13add7466413ef2458c429c9ef9c736ac49dd9b1",
+        "tamanho": 190625
+      }
     }
   ],
   "runtimes": {
@@ -93,10 +107,10 @@
     }
   },
   "instalador": {
-    "versao": "2026.12.10",
-    "arquivo": "Central_Setup_2026.12.10.exe",
-    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.10/Central_Setup_2026.12.10.exe",
-    "sha256": "ca89b191df2fbc9667f4830d01d0f00b83693aad034461d0eb64153f4a12316b",
-    "tamanho": 57707911
+    "versao": "2026.12.11",
+    "arquivo": "Central_Setup_2026.12.11.exe",
+    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.11/Central_Setup_2026.12.11.exe",
+    "sha256": "5cd4e3fcea6633e5c6f3106a95566a2c10d36ebc647cc475763222784522e844",
+    "tamanho": 57710587
   }
 }
