@@ -98,6 +98,20 @@
         "sha256": "234364168c4e92ab71f5c7aeb7f372baa014d430224c0d28f2c0772c2871e49e",
         "tamanho": 193097
       }
+    },
+    {
+      "versao": "2026.12.13",
+      "data": "16/12/2026",
+      "commit": "951bd4bd",
+      "notas": "Cartao do Big Bang tambem abre o Big Bang em codigo-fonte; se ele falhar ao abrir, o erro aparece.",
+      "runtime": "py3.13.14-4990bb71",
+      "retirada": false,
+      "codigo": {
+        "arquivo": "Central_2026.12.13.zip",
+        "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.13/Central_2026.12.13.zip",
+        "sha256": "c87f59b115e1a72e3e48f5002786f99766040aa793243bac6aacb012ec4b46b8",
+        "tamanho": 194061
+      }
     }
   ],
   "runtimes": {
@@ -121,10 +135,10 @@
     }
   },
   "instalador": {
-    "versao": "2026.12.12",
-    "arquivo": "Central_Setup_2026.12.12.exe",
-    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.12/Central_Setup_2026.12.12.exe",
-    "sha256": "d24777d18a028cf6854d1ea95a701d3542dc0f14a7eca6a7ad6fd9bd326a6f7a",
-    "tamanho": 57711825
+    "versao": "2026.12.13",
+    "arquivo": "Central_Setup_2026.12.13.exe",
+    "url": "https://github.com/luizeocunha-spec/ferramentas-versoes/releases/download/v2026.12.13/Central_Setup_2026.12.13.exe",
+    "sha256": "53502093b6987fa59274d826e4ff3992b68ca6e8ac661316daed27d06469d046",
+    "tamanho": 57712453
   }
 }
