@@ -8,12 +8,28 @@ com a contabilidade, consulta ao Simples Nacional e outras. Ele se atualiza sozi
 
 ## 1. Baixar e instalar
 
+> ### ⚠️ Antes de baixar: o Windows pode mostrar um aviso
+>
+> O instalador ainda não tem assinatura digital, então o Windows desconfia dele ao
+> abrir. Isso acontece antes de o instalador começar, e o que fazer depende do aviso:
+>
+> | Aviso que aparece | O que fazer |
+> |---|---|
+> | Tela azul *"O Windows protegeu o computador"* | É esperado. Clique em **Mais informações** e depois em **Executar assim mesmo**. |
+> | *"Uma política de Controle de Aplicativo bloqueou este arquivo"* | É o **Controle Inteligente de Aplicativos** do Windows, que não deixa liberar o arquivo. **Fale com o responsável pela Central** antes de mexer em qualquer configuração. |
+>
+> Para saber se o Controle Inteligente está ligado no seu computador: **Segurança do
+> Windows → Controle de aplicativos e navegador → Controle Inteligente de Aplicativos**
+> (os nomes podem variar um pouco conforme a versão do Windows). Não o desligue por
+> conta própria: em muitas versões, depois de desligado, ele só volta reinstalando o
+> Windows.
+
 1. **Baixe o instalador** (sempre a versão mais nova):
    **[Central_Setup.exe](https://github.com/luizeocunha-spec/ferramentas-versoes/releases/latest/download/Central_Setup.exe)**
-   (cerca de 50 MB).
-2. **Abra o arquivo baixado.** Como o instalador não tem assinatura digital, o Windows
-   pode mostrar a tela azul *"O Windows protegeu o computador"*. Clique em
-   **Mais informações** e depois em **Executar assim mesmo**.
+   (cerca de 58 MB).
+2. **Abra o arquivo baixado.** Se aparecer a tela azul *"O Windows protegeu o
+   computador"*, clique em **Mais informações** e depois em **Executar assim mesmo**
+   (veja o quadro acima).
 3. **Siga o instalador:** marque *"Criar atalho na Área de Trabalho"* se quiser o ícone,
    clique em **Avançar → Instalar → Concluir**.
    - Não precisa ser administrador do computador.
@@ -210,6 +226,7 @@ Cruza de uma vez a ECD, a EFD ICMS-IPI e a EFD-Contribuições.
 | Situação | O que fazer |
 |---|---|
 | *"O Windows protegeu o computador"* ao instalar | **Mais informações → Executar assim mesmo**. |
+| *"Uma política de Controle de Aplicativo bloqueou este arquivo"* | Controle Inteligente de Aplicativos ligado: fale com o responsável pela Central (veja o quadro do item 1). |
 | Erro ao salvar: arquivo em uso | Feche o arquivo de saída no Excel e tente de novo. |
 | PDF → Excel não converte | Confira se o PDF tem texto selecionável (não escaneado). |
 | `.xlsb` não é gerado | É preciso ter o Microsoft Excel instalado. |
